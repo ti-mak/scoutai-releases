@@ -4,6 +4,12 @@ ScoutAI finds job openings on company career pages and job boards, and keeps tra
 
 **[Download the latest version](https://github.com/ti-mak/scoutai-releases/releases/latest)** for Mac or Windows. The app's **Update** button checks this page for new versions.
 
+![The list of open jobs in ScoutAI](docs/open-jobs.png)
+
+![The job boards ScoutAI reads](docs/job-boards.png)
+
+The companies and jobs in these screenshots are made up.
+
 ## What it does
 
 - **Finds companies' own job boards** on 13 recruiting platforms, including Greenhouse, Lever, Ashby, Workable and Zoho Recruit, using Google searches.
